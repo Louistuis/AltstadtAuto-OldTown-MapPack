@@ -24,7 +24,7 @@ export function planToJSON(map) {
   return {
     meta: {
       name: 'AltstadtAuto Old Town',
-      credit: 'Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com). MIT License.',
+      credit: 'Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com). MITNC-1.0 License.',
       units: 'metres', up: '+y', axes: 'three.js, right-handed, y up. The code calls +z north (the river runs along x; the promenade and the cathedral are on the +z bank). The evening sun stands toward -x, -z.',
       seed: P.seed,
       bounds: { x0: -P.WALL, x1: P.WALL, z0: -P.WALL, z1: P.WALL, innerWallFace: P.B },

@@ -82,7 +82,7 @@ export function bakeForExport(map, { detail = 'medium', jail = true } = {}) {
   const skip = detail === 'high' ? FAR : NEAR;
   const out = new THREE.Group();
   out.name = 'AltstadtAuto_OldTown';
-  out.userData = { credit: 'Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com). MIT License.', units: 'metres', up: '+y' };
+  out.userData = { credit: 'Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com). MITNC-1.0 License.', units: 'metres', up: '+y' };
   const mats = new Map(), avgs = new Map(), buckets = new Map();
   const bucket = (mat, x, z) => {
     const em = exportMaterialFor(mat, mats);

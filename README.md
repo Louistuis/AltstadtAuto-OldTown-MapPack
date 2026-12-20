@@ -1,6 +1,6 @@
 # AltstadtAuto: the Old Town
 
-**The world of AltstadtAuto, as free, MIT-licensed code you can run, read and bring into your own game.**
+**Explore the world of AltstadtAuto and bring it into your own game under MITNC-1.0.**
 By Louis Nordbø. Play the game at **[wta.lou15.com](https://wta.lou15.com)**.
 
 ![The Old Town from the air at dusk](previews/01-aerial.jpg)
@@ -43,8 +43,8 @@ ride a scooter along the river, and see how the town reacts.
   the town to the textures, the cars and the sounds, is generated in code.
 
 The full game is closed source, made by Louis Nordbø. Play it at
-[wta.lou15.com](https://wta.lou15.com). This repository is the open part: the Old Town map
-component the game uses, given away for free under the MIT License.
+[wta.lou15.com](https://wta.lou15.com). This repository contains the Old Town map
+from the game, available for free under MITNC-1.0.
 
 ## The Old Town
 
@@ -92,7 +92,7 @@ are simple stand-ins here; the game has real ones):
 
 ```
 README.md                 this file
-LICENSE                   MIT License
+LICENSE                   MITNC-1.0 License
 PROMPT.md                 the master prompt: how to run and integrate the code, plus the full design spec
 PROMPTS/                  shorter prompts, one topic each (layout, buildings, landmarks, streets, lighting, integration)
 code/                     the generator: plain ES modules on three.js 0.169
@@ -242,13 +242,14 @@ this repository never need it.
 
 ## License and credit
 
-The Old Town map pack is free: it is released under the [MIT License](LICENSE), copyright (c) 2026
-Louis Nordbø. Anyone may use, change and ship it, in BridgeZone or any other game, commercial or
-not. Credit is appreciated wherever the map appears:
+The Old Town map pack is free: it is released under the [MITNC-1.0 License](LICENSE), copyright (c) 2026
+Louis Nordbø. You can use, change and ship it in commercial and noncommercial games subject to
+the license, including its exclusion of Anthropic and related parties. Keep the license with the
+code. Credit is appreciated wherever the map appears.
 
 > Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com).
 
-The MIT License covers this repository only. The AltstadtAuto game itself (its vehicles, people,
+The MITNC-1.0 License covers this repository only. The AltstadtAuto game itself (its vehicles, people,
 gameplay, music, sounds and fonts) is closed source and not part of this pack.
 
 three.js (MIT) is loaded from a CDN at runtime and is not part of this repository.

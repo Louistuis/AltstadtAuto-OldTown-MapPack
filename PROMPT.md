@@ -115,7 +115,7 @@ Your task, in order:
 3. Performance (measured in the viewer): about 1,300 draw calls and 2 million triangles over the
    whole town from the air, 500 to 850 draw calls at street level. Keep the LOD swap (`map.update`) running; on weak devices use `post.setQuality('low')`
    or skip `engine/post.js`, set `shadowRes: 1024`, and consider `jail: false`.
-4. The pack is MIT-licensed (keep the LICENSE file with the code). Credit is appreciated
+4. The pack uses MITNC-1.0 (keep the LICENSE file with the code). Credit is appreciated
    somewhere players can see it (credits screen or map info):
    "Old Town map by Louis Nordbø, from AltstadtAuto (https://wta.lou15.com)."
 

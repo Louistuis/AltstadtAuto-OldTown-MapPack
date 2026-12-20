@@ -25,7 +25,7 @@ Prompt:
 >    seats: `map.seats`; parked vehicles: `map.parking` (spawn the game's own cars there).
 > 6. If the game's unit is not metres, scale `map.group` and the collider numbers together; if the
 >    game is z-up, rotate the group -90 degrees about x and swap the collider axes.
-> 7. License: MIT (keep LICENSE with the code). Credit appreciated: "Old Town map by Louis
+> 7. License: MITNC-1.0 (keep LICENSE with the code). Credit appreciated: "Old Town map by Louis
 >    Nordbø, from AltstadtAuto (https://wta.lou15.com)."
 >
 > Not three.js? Import `data/oldtown-medium.glb` (plain meshes with vertex colours, no custom

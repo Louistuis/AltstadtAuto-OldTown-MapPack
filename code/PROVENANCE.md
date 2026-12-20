@@ -10,7 +10,7 @@ after Alpha 2.1), also recorded in `code/GAME_COMMIT`. Louis re-exports from new
 `python3 tools/export-from-game.py <game checkout> [ref]`.
 
 Every code file in this pack is Louis Nordbø's own work: either his AltstadtAuto map code, or code
-written fresh for this pack. The whole pack is released under the MIT License (see `LICENSE`).
+written fresh for this pack. The whole pack is released under the MITNC-1.0 License (see `LICENSE`).
 
 ## Old Town generator (`code/oldtown/`)
 
